@@ -18,3 +18,12 @@ Seaborn Titanic Dataset
 - Accuracy, Precision, Recall, F1-score
 - Confusion Matrix
 - ROC Curve with AUC score
+
+## Recorded Notebook Results
+- Accuracy: `0.7765`
+- Precision: `0.7302`
+- Recall: `0.6667`
+- F1 Score: `0.6970`
+- ROC-AUC: `0.7991`
+
+*(Values taken directly from executed outputs in `Task7_Logistic_Regression_AIML.ipynb`; guided learning assignment — Elevate Labs AI & ML Internship.)*
